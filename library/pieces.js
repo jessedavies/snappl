@@ -136,7 +136,7 @@ export function settingsWindow({ pane = 'Shortcuts', recording = null, hover = n
       ${settingRow('Show snap pop-up', 'The glass tile that shows where the window went', switchEl(showPopup))}<div class="sp-divider"></div>
       ${settingRow('Accessibility', trusted ? 'Allowed. Snappl can move windows.' : 'Needed to move other apps’ windows', trusted ? '' : pill('Open Settings'))}</div>`;
   }
-  const foot = `<div style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;justify-content:space-between;align-items:flex-end">${wallLabel(PAINTINGS[painting][0])}${pane === 'Shortcuts' ? pill('Restore Spectacle defaults', cleared.length === 0) : ''}</div>`;
+  const foot = `<div style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;justify-content:space-between;align-items:flex-end">${wallLabel(PAINTINGS[painting][0])}${pane === 'Shortcuts' ? pill('Restore to default', cleared.length === 0) : ''}</div>`;
   return painted(`<div style="height:740px;position:relative">${head}<div style="display:flex;flex-direction:column;gap:12px;padding:8px 20px">${body}</div>${foot}</div>`, 'width:600px;height:740px;border-radius:12px', painting);
 }
 

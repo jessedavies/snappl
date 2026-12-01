@@ -197,7 +197,7 @@ struct SettingsView: View {
             WallLabel(title: "Sunny Day", artist: "Clarice Beckett")
             Spacer()
             if tab == .shortcuts {
-                Button("Restore Spectacle defaults") { prefs.restoreSpectacleDefaults() }
+                Button("Restore to default") { prefs.restoreSpectacleDefaults() }
                     .buttonStyle(GlassPillStyle())
                     .disabled(prefs.isUsingDefaults)
             }
